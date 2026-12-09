@@ -37,7 +37,7 @@ Weather-Data-Analyzer/
 🚀 Getting Started
 1. Clone the Repository
 bash
-git clone https://github.com/your-username/Weather-Data-Analyzer.git
+git clone https://github.com/sreyaseemusib2005-beep/weather-data-analyzer.git
 
 2. Navigate to the Project Directory
 bash
